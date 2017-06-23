@@ -185,6 +185,9 @@ Loader의 설정은 `rules` 프로퍼티를 통해 이루어지는데, rules 프
 >
 > \> npm install --save-dev tslint tslint-loader
 
+*참고 : tslint 기본 설정 파일 생성*
+
+> \> ./node_modules/.bin/tslint --init 
 
 **Resolve**
 extensions를 등록해두면, import시에 확장자 생략이 가능하다.
